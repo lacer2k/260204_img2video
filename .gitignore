@@ -1,0 +1,6 @@
+.DS_Store
+source_material/
+tests/assets/sample_renders/
+tests/assets/run/
+__pycache__/
+*.pyc
